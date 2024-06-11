@@ -1,10 +1,11 @@
 Welcome to the Shop wiki!
 
 
-Augmented Reality Furniture Shopping App
+Augmented Reality Furniture App and Tiles app
 
-Overview:
-I have developed an innovative Augmented Reality (AR) app that transforms how users shop for furniture. This project, completed in four days, leverages Flutter for the initial design and Unity for enhanced AR capabilities, making it a versatile and user-friendly tool. Despite facing challenges with internet connectivity and cloud services in a rural setting, I persevered to create a functional and interactive shopping experience.
+My Contribution Overview:
+I have developed an innovative Augmented Reality (AR) app that transforms how users shop for furniture. This project, completed in four days, leverages Flutter for the initial design and Unity for enhanced AR capabilities, making it a versatile and user-friendly tool. Despite facing challenges with very  poor internet connectivity and cloud services in a rural village setting, I persevered to create a functional and interactive shopping experience.
+##Number of persons in project= 1 ##
 
 ###Key Features###:
 
@@ -77,6 +78,6 @@ I have developed an innovative Augmented Reality (AR) app that transforms how us
 
 
 
-
+##Number of persons in project : 1##
 ##Conclusion##:
 This project showcases my ability to quickly learn and apply new technologies to solve real-world problems. Despite facing significant challenges, I successfully developed a functional AR app that offers substantial value to users. I am excited about the potential of this app and eager to bring my skills to your team.
